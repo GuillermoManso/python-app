@@ -19,7 +19,7 @@ def home():
             # Simple static exchange rates
             rates = {
                 ('EUR', 'USD'): 1.1,
-                ('USD', 'EUR'): 0.91,
+                ('USD', 'EUR'): 0.81,
                 ('EUR', 'GBP'): 0.86,
                 ('GBP', 'EUR'): 1.16,
                 ('USD', 'GBP'): 0.78,
